@@ -1,0 +1,23 @@
+{
+  "agent_name": "pipeline_agent",
+  "job_name": "Business Fit: Method Procurment Technologies LLC | Inbound",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-02T13:18:46.093212+00:00",
+  "completed_at": "2026-12-02T13:18:47.911645+00:00",
+  "duration_seconds": 1.818433,
+  "input_tokens": 4567,
+  "output_tokens": 132,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 4567,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.013701,
+  "cost_output": 0.00198,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.015681
+}
