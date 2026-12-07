@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: Weeztix | Product Interview | Campaign #1",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-07T13:01:37.137209+00:00",
+  "completed_at": "2026-12-07T13:02:02.955943+00:00",
+  "duration_seconds": 25.818734,
+  "input_tokens": 9247,
+  "output_tokens": 1115,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 9247,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.027741000000000002,
+  "cost_output": 0.016725,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.044466000000000006
+}
