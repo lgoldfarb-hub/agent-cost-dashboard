@@ -1,0 +1,23 @@
+{
+  "agent_name": "followup_tracker",
+  "job_name": "Daily run 2026-12-08",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-08T19:00:23.433516+00:00",
+  "completed_at": "2026-12-08T19:01:01.433251+00:00",
+  "duration_seconds": 37.999735,
+  "input_tokens": 1054,
+  "output_tokens": 240,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 1054,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.003162,
+  "cost_output": 0.0036,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.006762
+}
