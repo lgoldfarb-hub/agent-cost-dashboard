@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: Sendr | Inbound",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-08T13:03:15.383503+00:00",
+  "completed_at": "2026-12-08T13:03:19.156844+00:00",
+  "duration_seconds": 3.773341,
+  "input_tokens": 8206,
+  "output_tokens": 184,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 8206,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.024618,
+  "cost_output": 0.00276,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.027378
+}
