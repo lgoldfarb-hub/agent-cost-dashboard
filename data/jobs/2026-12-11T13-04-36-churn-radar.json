@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze:  Darwin AI | Zapier+reviews Batch 19 | April\u201925",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-11T13:04:36.053971+00:00",
+  "completed_at": "2026-12-11T13:04:51.815480+00:00",
+  "duration_seconds": 15.761509,
+  "input_tokens": 9889,
+  "output_tokens": 706,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 9889,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.029667,
+  "cost_output": 0.01059,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.040257
+}
