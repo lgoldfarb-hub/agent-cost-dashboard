@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: Feefo | Event | Booth | SaaStock 2025",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-11T13:05:30.800501+00:00",
+  "completed_at": "2026-12-11T13:05:44.990311+00:00",
+  "duration_seconds": 14.18981,
+  "input_tokens": 12521,
+  "output_tokens": 526,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 12521,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.037563,
+  "cost_output": 0.00789,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.045453
+}
