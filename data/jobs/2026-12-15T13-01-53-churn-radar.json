@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: Knack | Inbound",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-15T13:01:53.085285+00:00",
+  "completed_at": "2026-12-15T13:01:57.448169+00:00",
+  "duration_seconds": 4.362884,
+  "input_tokens": 12846,
+  "output_tokens": 211,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 12846,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.038538,
+  "cost_output": 0.0031650000000000003,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.041703000000000004
+}
