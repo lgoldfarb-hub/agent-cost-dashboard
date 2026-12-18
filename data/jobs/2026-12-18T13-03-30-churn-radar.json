@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: TimelinesAI | Inbound (from outreach 2024)",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-18T13:03:30.898664+00:00",
+  "completed_at": "2026-12-18T13:03:47.917601+00:00",
+  "duration_seconds": 17.018937,
+  "input_tokens": 9477,
+  "output_tokens": 662,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 9477,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.028430999999999998,
+  "cost_output": 0.009930000000000001,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.038361
+}
