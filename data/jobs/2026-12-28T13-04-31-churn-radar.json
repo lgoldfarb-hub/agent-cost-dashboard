@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: Passcreator | Inbound",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-28T13:04:31.897202+00:00",
+  "completed_at": "2026-12-28T13:04:59.842766+00:00",
+  "duration_seconds": 27.945564,
+  "input_tokens": 12316,
+  "output_tokens": 1163,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 12316,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.036948,
+  "cost_output": 0.017445,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.054393
+}
