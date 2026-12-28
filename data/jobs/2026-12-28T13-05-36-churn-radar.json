@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: ECAL | TAM Batch 1 - Sales automation SaaS",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-28T13:05:36.398220+00:00",
+  "completed_at": "2026-12-28T13:05:40.328341+00:00",
+  "duration_seconds": 3.930121,
+  "input_tokens": 8922,
+  "output_tokens": 183,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 8922,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.026765999999999998,
+  "cost_output": 0.002745,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.029511
+}
