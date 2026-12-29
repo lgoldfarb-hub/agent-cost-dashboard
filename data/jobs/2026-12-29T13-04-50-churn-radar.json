@@ -1,0 +1,23 @@
+{
+  "agent_name": "churn-radar",
+  "job_name": "analyze: BotConversa | Zapier Batch 16 - Resequence",
+  "model": "claude-sonnet-4-6",
+  "started_at": "2026-12-29T13:04:50.955613+00:00",
+  "completed_at": "2026-12-29T13:04:57.514296+00:00",
+  "duration_seconds": 6.558683,
+  "input_tokens": 8310,
+  "output_tokens": 300,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "system_prompt_tokens": 0,
+  "tool_result_tokens": 0,
+  "conversation_tokens": 8310,
+  "web_searches": 0,
+  "status": "success",
+  "cost_input": 0.02493,
+  "cost_output": 0.0045,
+  "cost_cache_read": 0.0,
+  "cost_cache_write": 0.0,
+  "cost_web_search": 0.0,
+  "cost_total": 0.02943
+}
